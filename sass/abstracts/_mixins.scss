@@ -1,0 +1,55 @@
+// ==========================================================================
+// MIXINS DE SASS - PROYECTO: SMARTBUDGET
+// ==========================================================================
+
+// 1. GESTIÓN DE RESPONSIVIDAD (MEDIA QUERIES)
+// --------------------------------------------------------------------------
+// Mapa de breakpoints alineado con los estándares nativos de Bootstrap 5.
+$breakpoints: (
+  'sm': 576px,
+  'md': 768px,
+  'lg': 992px,
+  'xl': 1200px,
+  'xxl': 1400px
+);
+
+/// Mixin para aplicar Media Queries de manera limpia y declarativa.
+/// @param {String} $breakpoint - Clave del mapa ($sm, $md, $lg, $xl, $xxl)
+@mixin respond-to($breakpoint) {
+  // Verifica si la clave existe dentro del mapa de breakpoints
+  @if map-has-key($breakpoints, $breakpoint) {
+    // Obtiene el valor en píxeles asociado a la clave
+    $value: map-get($breakpoints, $breakpoint);
+    
+    @media (min-width: $value) {
+      @content; // Aquí se inyecta el CSS personalizado
+    }
+  } 
+  @else {
+    @warn "El valor '#{$breakpoint}' no existe en el mapa de breakpoints.";
+  }
+}
+
+
+// 2. DISPOSICIÓN DE ELEMENTOS (FLEXBOX UTILS)
+// --------------------------------------------------------------------------
+/// Mixin rápido para centrar elementos o estructurar cajas Flexbox en una línea.
+/// @param {String} $justify [center] - Alineación del eje principal
+/// @param {String} $align [center] - Alineación del eje cruzado
+/// @param {String} $direction [row] - Dirección del flujo de caja
+@mixin flex-layout($justify: center, $align: center, $direction: row) {
+  display: flex;
+  flex-direction: $direction;
+  justify-content: $justify;
+  align-items: $align;
+}
+
+
+// 3. ESTILOS DE COMPONENTES REUTILIZABLES
+// --------------------------------------------------------------------------
+/// Mixin para transiciones suaves globales (Ideal para botones, enlaces y tarjetas BEM).
+/// @param {String} $property [all] - Propiedad CSS a animar
+/// @param {Time} $duration [0.3s] - Tiempo de duración de la animación
+@mixin transition-smooth($property: all, $duration: 0.3s) {
+  transition: $property $duration ease-in-out;
+}

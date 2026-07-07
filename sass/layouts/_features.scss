@@ -1,0 +1,38 @@
+.features {
+  background-color: $color-white;
+  border-radius: 8px;
+  padding: 5rem 2rem;
+
+  &__title {
+    text-align: center;
+    font-size: 2rem;
+    margin-bottom: 3rem;
+  }
+
+  &__grid {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: grid;
+    /* Por defecto en móvil: una sola columna vertical */
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+}
+
+.card {
+  background: $color-light;
+  padding: 2.5rem;
+  border-radius: 8px;
+  border: 1px solid rgba(0,0,0,0.05);
+  @include transition-smooth;
+
+  &:hover {
+    transform: translateY(-5px); /* Pequeña animación interactiva */
+    box-shadow: 0 10px 20px rgba(0,0,0,0.05);
+  }
+
+  &__title {
+    margin-bottom: 1rem;
+    color: $color-primary;
+  }
+}

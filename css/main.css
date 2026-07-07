@@ -1,0 +1,15 @@
+.btn { display: inline-block; padding: 10px 20px; border: none; cursor: pointer; }
+/* Modificadores */
+.btn--primary { background-color: #007bff; color: #fff; }
+.btn--secondary { background-color: #6c757d; color: #fff; }
+
+
+.navbar { background-color: #fff; box-shadow: 0 2px 4px rgba(0,0,0,.1); }
+.navbar__menu { display: flex; list-style: none; }
+.navba
+r__link { text-decoration: none; color: #333; }
+
+
+.card { border: 1px solid #e0e0e0; border-radius: 8px; padding: 20px; }
+.card__title { font-size: 1.25rem; margin-bottom: 10px; }
+.card__text { color: #555; }

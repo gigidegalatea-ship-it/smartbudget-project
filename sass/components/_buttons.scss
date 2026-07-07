@@ -1,0 +1,35 @@
+@import '../abstracts/variables';
+@import '../abstracts/mixins';
+
+.btn {
+  display: inline-block;
+  padding: 0.75rem 1.5rem;
+  font-family: $font-main;
+  font-weight: 600;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+  text-decoration: none;
+  text-align: center;
+  @include transition-smooth;
+
+  &--primary {
+    background-color: $color-primary;
+    color: $color-white;
+
+    &:hover {
+      background-color: darken($color-primary, 10%);
+    }
+  }
+
+  &--secondary {
+    background-color: transparent;
+    color: $color-dark;
+    border: 2px solid $color-dark;
+
+    &:hover {
+      background-color: $color-dark;
+      color: $color-white;
+    }
+  }
+}

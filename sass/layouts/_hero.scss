@@ -1,0 +1,37 @@
+.hero {
+  max-width: 1200px;
+  margin: 4rem auto;
+  padding: 2rem 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+  align-items: center;
+
+  &__content {
+    flex: 1;
+    text-align: center;
+  }
+  &__title {
+    font-size: 1.8rem;
+    line-height: 1.2;
+    margin-bottom: 1.5rem;
+  }
+
+  &__text {
+    font-size: 1.125rem;
+    margin-bottom: 2rem;
+    color: lighten($color-dark, 20%);
+  }
+
+  &__preview {
+    flex: 1;
+    width: 100%;
+  }
+
+  &__img {
+    width: 100%;
+    height: auto;
+    border-radius: 12px;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+  }
+}	

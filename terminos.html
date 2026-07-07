@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SmartBudget - Términos y Privacidad</title>
+    <!-- CDN de Bootstrap 5.3.3 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Nuestro archivo CSS compilado desde SASS -->
+    <link rel="stylesheet" href="css/main.css">
+</head>
+<body>
+
+    <!-- COMPONENTE: Navbar -->
+    <header class="sticky-top bg-white shadow-sm main-header">
+        <nav class="navbar navbar-expand-md navbar-light container main-nav" aria-label="Navegación principal">
+            <div class="container-fluid px-0 main-nav__container">
+                <a class="navbar-brand fw-bold text-primary main-nav__logo" href="index.html">SmartBudget</a>
+                <button class="navbar-toggler main-nav__toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navSmartBudget" aria-controls="navSmartBudget" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <div class="collapse navbar-collapse main-nav__collapse" id="navSmartBudget">
+                    <ul class="navbar-nav mx-auto mb-2 mb-md-0 main-nav__menu">
+                        <li class="nav-item main-nav__item">
+                            <a class="nav-link main-nav__link" href="index.html">Inicio</a>
+                        </li>
+                        <li class="nav-item main-nav__item">
+                            <a class="nav-link main-nav__link" href="funcionalidades.html">Funcionalidades</a>
+                        </li>
+                        <li class="nav-item main-nav__item">
+                            <a class="nav-link main-nav__link" href="contacto.html">Contacto</a>
+                        </li>
+                    </ul>
+                    <div class="d-flex main-nav__actions">
+                        <button class="btn btn-outline-dark main-nav__btn main-nav__btn--login" type="button" data-bs-toggle="modal" data-bs-target="#loginModal">
+                            Ingresar
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main class="main-content container my-5 py-4" style="max-width: 800px;">
+        <h1 class="fw-bold mb-4">Términos de Servicio y Privacidad</h1>
+        <p class="lead text-muted">Última actualización: Julio 2026</p>
+        <hr class="my-4">
+        
+        <h2 class="h4 fw-bold text-primary mb-3">1. Uso de la plataforma</h2>
+        <p class="text-muted">Al utilizar SmartBudget, aceptas cumplir con los estándares de seguridad y uso adecuado de herramientas financieras modulares.</p>
+
+        <h2 class="h4 fw-bold text-primary mt-4 mb-3">2. Protección de Datos</h2>
+        <p class="text-muted">Tus datos financieros e información de inicio de sesión se encuentran protegidos bajo encriptación SSL de nivel bancario. No compartimos tu información con terceros bajo ninguna circunstancia.</p>
+    </main>
+
+    <!-- COMPONENTE COMPLEMENTARIO: Modal de Login -->
+    <div class="modal fade auth-modal" id="loginModal" tabindex="-1" aria-labelledby="loginModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered auth-modal__dialog">
+            <div class="modal-content auth-modal__content">
+                <div class="modal-header auth-modal__header">
+                    <h5 class="modal-title fw-bold auth-modal__title" id="loginModalLabel">Iniciar Sesión</h5>
+                    <button type="button" class="btn-close auth-modal__close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body text-start auth-modal__body">
+                    <form class="auth-modal__form">
+                        <div class="mb-3 auth-modal__form-group">
+                            <label for="loginEmail" class="form-label auth-modal__label">Email</label>
+                            <input type="email" class="form-control auth-modal__input" id="loginEmail" placeholder="tu@correo.com" required>
+                        </div>
+                        <div class="mb-3 auth-modal__form-group">
+                            <label for="loginPassword" class="form-label auth-modal__label">Contraseña</label>
+                            <input type="password" class="form-control auth-modal__input" id="loginPassword" required>
+                        </div>
+                        <button type="submit" class="btn btn-primary w-100 auth-modal__submit-btn">Ingresar</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- COMPONENTE: Footer -->
+    <footer class="bg-dark text-white py-4 mt-5 main-footer">
+        <div class="container d-flex flex-column flex-md-row justify-content-between align-items-center main-footer__container">
+            <p class="small mb-2 mb-md-0 main-footer__copyright">&copy; 2026 SmartBudget. Desarrollado para el Equipo de Producto front-end.</p>
+            <div class="small main-footer__links">
+                <a href="terminos.html" class="text-white-50 me-3 text-decoration-none main-footer__link">Términos de Servicio</a>
+                <a href="terminos.html" class="text-white-50 text-decoration-none main-footer__link">Política de Privacidad</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript Único de Bootstrap 5.3 -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

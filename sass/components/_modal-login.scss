@@ -1,0 +1,26 @@
+.auth-modal {
+    &__content {
+        border-radius: 12px;
+        border: none;
+        box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+    }
+
+    &__header {
+        border-bottom: 1px solid #efefef;
+    }
+
+    &__label {
+        font-weight: 500;
+        font-size: 0.9rem;
+    }
+
+    &__input {
+        border-radius: 6px;
+        padding: 0.6rem 0.75rem;
+    }
+
+    &__submit-btn {
+        padding: 0.7rem;
+        font-weight: 600;
+    }
+}

@@ -1,0 +1,26 @@
+// Bloque: La tarjeta como entidad completa
+.feature-card {
+    border-radius: 12px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+    background-color: $color-light;
+    transition: transform 0.3s ease;
+
+    // Modificador: Por si quieres resaltar una tarjeta sobre las otras
+    &--featured {
+        border: 2px solid $color-primary;
+        transform: scale(1.05);
+    }
+
+    // Elemento: El título interno de la tarjeta
+    &__title {
+        font-weight: $font-weight-bold;
+        color: $color-primary;
+        margin-bottom: 1rem;
+    }
+
+    // Elemento: El texto descriptivo
+    &__text {
+        color: $color-muted;
+        font-size: 0.95rem;
+    }
+}
